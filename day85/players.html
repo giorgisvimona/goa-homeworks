@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Spain Players</title>
+<style>
+    *{
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: #f5f5f5;
+    color: #222;
+}
+header{
+    background-color: #aa151b;
+    color: white;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+    .players{
+padding:50px;
+text-align:center;
+}
+
+.players-box{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.player{
+background:white;
+width:220px;
+padding:20px;
+border-radius:15px;
+box-shadow:0 5px 15px #ccc;
+}
+ h2:hover{
+    transform: scale(1.1);
+    transition: .4s;
+}
+.player img{
+width:180px;
+height:220px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.player h3{
+margin-top:15px;
+color:#aa151b;
+}
+
+.player p{
+color:#555;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    position:relative;
+    transition:.3s;
+}
+
+nav a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-5px;
+    width:0;
+    height:3px;
+    background:#ffd700;
+    transition:.3s;
+}
+
+nav a:hover::after{
+    width:100%;
+}
+
+nav a:hover{
+    color:#ffd700;
+}
+.player{
+    background:white;
+    width:250px;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    transition:.3s;
+    cursor:pointer;
+}
+
+.player img{
+    width:200px;
+    height:250px;
+    object-fit:cover;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.player:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 25px rgba(170,21,27,0.5);
+}
+
+.player:hover img{
+    transform:scale(1.05);
+}
+
+.player h3{
+    margin-top:15px;
+    color:#aa151b;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1> Spain Players</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="players.html">Players</a>
+<a href="History.html">History</a>
+<a href="Trophies.html">Trophies</a>
+</nav>
+
+</header>
+
+<section class="players">
+
+<h2 style="margin-bottom: 40px;">National Team Squad</h2>
+
+<div class="players-box">
+
+<div class="player">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5KmoaPPlo0AO6EwemT2PbCo9tzOzU-0pXSkzg9AI6tA&s=10" alt="Lamine Yamal">
+<h3>Lamine Yamal</h3>
+<p>Forward</p>
+</div>
+
+<div class="player">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI4NVR8HsAI4yF5bt3wrZc_W6UWWH8UroUWkGDqyRULg&s=10" alt="Pedri">
+<h3>Pedri</h3>
+<p>Midfielder</p>
+</div>
+
+<div class="player">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR33ZoTlb5_kUufwPu7ktP6FWFxXo7_aK05RPg1z2qFYQ&s" alt="Rodri">
+<h3>Rodri</h3>
+<p>Midfielder</p>
+</div>
+
+<div class="player">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsmD5Slxxd5KM7slGtaTbVtRBxS7V_ZSxxGFDCKdoFLQ&s=10" alt="Dani Olmo">
+<h3>Dani Olmo</h3>
+<p>Midfielder</p>
+</div>
+
+<div class="player">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9OyJnIAEeXe2_rYe2QlKqTZzAWqEaV2KzDXOKaJCaxA&s=10" alt="Alvaro Morata">
+<h3>Álvaro Morata</h3>
+<p>Forward</p>
+</div>
+<div class="player">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnznB96IxLSajo4O0B3wvqISg-_CymJA8bsysyZyyPjg&s=10" alt="Nico Williams">
+<h3>Nico Williams</h3>
+<p>Forward</p>
+</div>
+
+<div class="player">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRR6XkO8p6CTO21gwYnEliz2bLEB5BjPWep3cB237qQg&s=10" alt="Ferran Torres">
+<h3>Ferran Torres</h3>
+<p>Forward</p>
+</div>
+
+<div class="player">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXy6QxZfz-1QA-svch8isfmeZKYzIZNb21wGA7ViWJEg&s=10" alt="Mikel Oyarzabal">
+<h3>Mikel Oyarzabal</h3>
+<p>Forward</p>
+</div>
+
+<div class="player">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfBgnXFMUiSZr3uSuI_QbP4Uxtlf4ZBvS4uk2XNW8E_g&s=10" alt="Dani Carvajal">
+<h3>Dani Carvajal</h3>
+<p>Defender</p>
+</div>
+
+<div class="player">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN0NvMbrZNqkDambRMW3X8EZ3jQfW0snjm4RcQBUtsvw&s" alt="Marc Cucurella">
+<h3>Marc Cucurella</h3>
+<p>Defender</p>
+</div>
+
+<div class="player">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp2IUWIr5iH1DHXnjkVpjs7DIuEb3iCQRl1u3U_eGTuQ&s=10" alt="Pau Cubarsi">
+<h3>Pau Cubarsi</h3>
+<p>Defender</p>
+</div>
+
+<div class="player">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU4TvCPFPgb6AqpCTWRrGHP9eo8a2BcVYGU7Am8EuF2Q&s=10" alt="Aymeric Laporte">
+<h3>Aymeric Laporte</h3>
+<p>Defender</p>
+</div>
+
+<div class="player">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP-EVec1Nlw_AehnV2v9D_MHBLGfUcXWKeay_6OAgGiA&s=10" alt="Unai Simon">
+<h3>Unai Simón</h3>
+<p>Goalkeeper</p>
+</div>
+</div>
+
+</section>
+
+</body>
+</html>

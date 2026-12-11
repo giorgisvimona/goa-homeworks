@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <form>
+    <label for="name"></label>
+    <input type="text" id="name" placeholder="Your name">
+    <label for="email"></label>
+    <input type="email" id="email" placeholder="Your email">
+    <label for="password"></label>
+    <input type="password" id="password" placeholder="Your password">
+
+    <button type="button" onclick="formmm()">Submit</button>
+</form>
+
+<script>
+function formmm() {
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let password = document.getElementById("password").value;
+
+    if (name === "") {
+        alert("Enter your name");
+    } else if (email === "") {
+        alert("Enter your email");
+    } else if (password === "") {
+        alert("Enter your password");
+    }
+}
+</script>
+</body>
+</html>

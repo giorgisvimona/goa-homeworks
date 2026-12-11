@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Spain History</title>
+<link rel="stylesheet" href="style.css">
+<style>
+    .history{
+    padding:60px;
+    text-align:center;
+    background:white;
+}
+
+
+.history h2{
+    font-size:40px;
+    color:#aa151b;
+    margin-bottom:30px;
+}
+
+
+.history img{
+    width:700px;
+    max-width:90%;
+    height:350px;
+    object-fit:cover;
+    border-radius:15px;
+    margin-bottom:30px;
+}
+
+
+.history p{
+    max-width:900px;
+    margin:20px auto;
+    font-size:18px;
+    line-height:1.6;
+}
+
+
+.moments{
+    padding:60px;
+    text-align:center;
+    background:#f5f5f5;
+}
+
+
+.moments h2{
+    font-size:35px;
+    color:#aa151b;
+    margin-bottom:30px;
+}
+
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+
+.card{
+    background:white;
+    width:220px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px #ccc;
+}
+
+
+.card h3{
+    color:#aa151b;
+    font-size:25px;
+    margin-bottom:15px;
+}
+
+
+.card p{
+    color:#444;
+    line-height:1.5;
+}
+ h2:hover{
+    transform: scale(1.1);
+    transition: .4s;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    position:relative;
+    transition:.3s;
+}
+
+nav a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-5px;
+    width:0;
+    height:3px;
+    background:#ffd700;
+    transition:.3s;
+}
+
+nav a:hover::after{
+    width:100%;
+}
+
+nav a:hover{
+    color:#ffd700;
+}
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 25px rgba(170,21,27,0.5);
+    transition: .4s;
+}
+.text{
+    height: 300px;
+    display: flex;
+    align-items: center;
+}
+.text:hover{
+    border-radius: 15px;
+    transform:translateY(-10px);
+    box-shadow:0 15px 25px rgba(170,21,27,0.5);
+    transition: .4s;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1> Spain History</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="players.html">Players</a>
+<a href="History.html">History</a>
+<a href="Trophies.html">Trophies</a>
+</nav>
+
+</header>
+
+
+<section class="history">
+
+<h2>The Story of La Roja</h2>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeDdJi1qVIi42IbsbeyuI5v7oSH8qI-e7TDJ8hxzu_GA&s=10" alt="Spain National Team History">
+
+
+<div class="text">
+    <p style="font-size: 20px;">Spain national football team is one of the most successful teams in the world.
+The team is famous for its possession style of football called "Tiki-Taka".
+Spain reached its greatest success in 2010 when it won the FIFA World Cup
+for the first time in history.The golden generation of Spain included legendary players such as
+Xavi, Andrés Iniesta, Iker Casillas and Sergio Ramos.</p>
+</div>
+
+</section>
+
+
+<section class="moments">
+
+<h2>Historic Moments</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>1964</h3>
+<p>Spain won its first European Championship.</p>
+</div>
+
+<div class="card">
+<h3>2008</h3>
+<p>Spain became European champions again.</p>
+</div>
+
+<div class="card">
+<h3>2010</h3>
+<p>Spain won the FIFA World Cup.</p>
+</div>
+
+<div class="card">
+<h3>2012</h3>
+<p>Spain won another European Championship.</p>
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>

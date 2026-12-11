@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box{
+            background-color: green;
+        }
+    </style>
+</head>
+<body>
+    <div id="box">baro </div>
+
+    <script>
+    const box = document.getElementById("box")
+
+    let width = 100
+
+    let interval = setInterval(() => {
+        width += 5
+        box.style.width = `${width}px`
+
+        if (width === 500) {
+            clearInterval(interval)
+        }
+    }, 1000)
+    </script>
+</body>
+</html>

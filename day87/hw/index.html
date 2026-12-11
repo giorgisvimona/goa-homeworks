@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Slider</title>
+    <style>
+        body {
+            background-color: black;
+            text-align: center;
+            font-family: Arial;
+        }
+        img {
+            position: relative;
+            top: 200px;
+            width: 600px;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            background-color: rgb(44, 43, 43);
+            color: red;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+        <button onclick="back()">back</button>
+    <img id="image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdLayfTl_ihLE13FNXgeWnR-dhVXLIxDeunx_SBRl4jA&s=10">
+    <button onclick="next()">Next</button>
+    <br><br><br><br><br><br><br><br><br><br><br>
+    <button onclick="slider2()">slide image left</button>
+    <button onclick="slider()">slide image right</button>
+    <script>
+        let images = [
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQkAH6ggxAyTU635t8GQO9qM0Wjmd1VjA-XY9kGdu6Cg&s=10",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp2IUWIr5iH1DHXnjkVpjs7DIuEb3iCQRl1u3U_eGTuQ&s=10",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP-EVec1Nlw_AehnV2v9D_MHBLGfUcXWKeay_6OAgGiA&s=10",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREXsktNW-7HpnZJRJ13X8tEqTtroJqc5OSjCDg3rJGEQ&s=10",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN0NvMbrZNqkDambRMW3X8EZ3jQfW0snjm4RcQBUtsvw&s"
+        ];
+        let index = 0;
+        function next() {
+            index++;
+            if (index == 5) {
+                index = 0;
+            }
+            document.getElementById("image").src = images[index];
+        }
+
+        function back() {
+            index--;
+            if (index < 0) {
+                index = 5;
+            }
+            document.getElementById("image").src = images[index];
+        }
+
+      let position = 0; 
+      function slider() { 
+        let i = document.getElementById("image"); 
+        position += 10; 
+        i.style.transform = `translateX(${position}px)`; 
+    }
+    function slider2() { 
+        let i = document.getElementById("image"); 
+        position -= 10; 
+        i.style.transform = `translateX(${position}px)`; 
+    }
+    </script>
+</body>
+</html>
+

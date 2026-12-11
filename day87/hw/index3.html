@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Password</title>
+    <style>
+        input {
+            padding: 10px;
+            margin: 5px;
+            border: 2px solid gray;
+        }
+        .red {
+            border-color: red;
+        }
+        .green {
+            border-color: green;
+        }
+    </style>
+</head>
+<body>
+    <h1>Password Form</h1>
+    <form>
+        <input type="password" id="password" placeholder="Password">
+        <input type="password" id="confirm" placeholder="Confirm Password">
+    </form>
+    <script>
+        let password = document.getElementById("password");
+        let confirm = document.getElementById("confirm");
+
+        function checkPassword() {
+            if (confirm.value === "") {
+                password.classList.remove("red", "green");
+                confirm.classList.remove("red", "green");
+                return;
+            }
+
+            if (password.value === confirm.value) {
+
+                password.classList.remove("red");
+                confirm.classList.remove("red");
+
+                password.classList.add("green");
+                confirm.classList.add("green");
+
+            } else {
+
+                password.classList.remove("green");
+                confirm.classList.remove("green");
+
+                password.classList.add("red");
+                confirm.classList.add("red");
+            }
+        }
+        password.addEventListener("input", checkPassword);
+        confirm.addEventListener("input", checkPassword);
+    </script>
+</body>
+</html>

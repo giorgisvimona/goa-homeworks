@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="form">
+        <input type="text" id="username" placeholder="Username">
+        <input type="email" id="email" placeholder="Email">
+        <input type="password" id="password" placeholder="Password">
+        <input type="number" id="age" placeholder="Age">
+        <button type="submit">Submit</button>
+    </form>
+
+    <script>
+    const form = document.getElementById("form");
+    form.addEventListener("submit", function(event) {
+    event.preventDefault();
+    const username = document.getElementById("username").value;
+    const email = document.getElementById("email").value;
+    const password = document.getElementById("password").value;
+    const age = document.getElementById("age").value;
+    if (username.length <= 7) {
+        alert("Username must be more the 7 letters");
+        return;
+    }
+    if (!email.includes("@")) {
+        alert("Email must contain @");
+        return;
+    }
+    if (password.length < 8 || password[0] !== password[0].toUpperCase()) {
+        alert("Password must be at least 8 aymbol and should start with big letter");
+        return;
+    }
+    if (age === "") {
+        alert("age is empty");
+        return;
+    }
+});
+    </script>
+</body>
+</html>

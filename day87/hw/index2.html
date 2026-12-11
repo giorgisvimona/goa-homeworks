@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>title</title>
+</head>
+<body>
+    <h1>Username Form</h1>
+    <form id="form">
+        <input type="text" id="username" placeholder="Username">
+        <p id="error"></p>
+        <button type="submit">Submit</button>
+    </form>
+
+    <script>
+        const form = document.getElementById("form");
+        form.addEventListener("submit", function(event) {
+            let username = document.getElementById("username").value;
+            let error = document.getElementById("error");
+
+            if (username.length < 5 || username.length > 15) {
+                event.preventDefault();
+                error.textContent = "Username უნდა იყოს 5-დან 15 სიმბოლომდე.";
+
+            } else {
+                error.textContent = "";
+                alert("good luck");
+            }
+        });
+    </script>
+
+</body>
+</html>

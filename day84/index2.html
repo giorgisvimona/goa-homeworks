@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>  
+<style>
+#cube {
+    width: 500px;
+    height: 500px;
+    background: green;
+}
+</style>
+</head>
+<body>
+    <div id="cube"></div>
+<script>
+let cube = document.getElementById("cube");
+let x = 0;
+let y = 0;
+function cubemov(e) {
+    if (e.key === "ArrowRight") {
+        x += 20;
+        cube.style.transform = `translate(${x}px, ${y}px)`;
+    }
+    if (e.key === "ArrowLeft") {
+        x -= 20;
+        cube.style.transform = `translate(${x}px, ${y}px)`;
+    }
+    if (e.key === "ArrowDown") {
+        y += 20;
+        cube.style.transform = `translate(${x}px, ${y}px)`;
+    }
+    if (e.key === "ArrowUp") {
+        y -= 20;
+        cube.style.transform = `translate(${x}px, ${y}px)`;
+    }
+}
+document.addEventListener("keydown", cubemov);
+</script>
+</body>
+</html>

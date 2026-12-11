@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Spain Trophies</title>
+<style>
+    *{
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: #f5f5f5;
+    color: #222;
+    min-height: 121vh;
+}
+header{
+    background-color: #aa151b;
+    color: white;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+    .trophies{
+    padding:60px;
+    text-align:center;
+    background:#f5f5f5;
+}
+
+
+.trophies h2{
+    font-size:40px;
+    color:#aa151b;
+    margin-bottom:40px;
+}
+
+
+.trophy-box{
+     display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:30px;
+}
+
+
+.trophy{
+    background:white;
+    width:280px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px #ccc;
+}
+
+
+.trophy img{
+    width:180px;
+    height:180px;
+    object-fit:contain;
+    margin-bottom:20px;
+}
+
+
+.trophy h3{
+    color:#aa151b;
+    font-size:22px;
+    margin-bottom:15px;
+}
+
+
+.trophy p{
+    font-size:18px;
+    margin:8px;
+    color:#444;
+}
+ h2:hover{
+    transform: scale(1.1);
+    transition: .4s;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    position:relative;
+    transition:.3s;
+}
+
+nav a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-5px;
+    width:0;
+    height:3px;
+    background:#ffd700;
+    transition:.3s;
+}
+
+nav a:hover::after{
+    width:100%;
+}
+
+nav a:hover{
+    color:#ffd700;
+}
+.trophy{
+    transition:.4s;
+}
+
+.trophy:hover{
+    transform:translateY(-10px) scale(1.03);
+    box-shadow:0 15px 30px rgba(170,21,27,.4);
+}
+
+.trophy img{
+    transition:.4s;
+}
+
+.trophy:hover img{
+    transform:scale(1.1);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1> Spain Trophies</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="players.html">Players</a>
+<a href="History.html">History</a>
+<a href="Trophies.html">Trophies</a>
+</nav>
+
+</header>
+
+
+<section class="trophies">
+
+<h2>Spain National Team Trophies</h2>
+
+<div class="trophy-box">
+
+<div class="trophy">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZCTCr0l0Vv4GdMTxY94wioqDypYANp0BwAB7HaZ3YWQ&s=10" alt="World Cup">
+<h3>FIFA World Cup</h3>
+<p> 2 Title</p>
+<p>2010</p>
+</div>
+
+
+<div class="trophy">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1F7_HLMyWNbI_NuoLeud3YIwSRX2zWeEj9kDSai78lA&s=10" alt="European Championship">
+<h3>UEFA European Championship</h3>
+<p> 4 Titles</p>
+<p>1964, 2008, 2012, 2024</p>
+</div>
+
+
+<div class="trophy">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqJf37cD-BfvkkyjkMAfWQ8eklIC0_2zUtLluhObUtFA&s=10" alt="Nations League">
+<h3>UEFA Nations League</h3>
+<p> 1 Title</p>
+<p>2023</p>
+</div>
+
+
+
+<div class="trophy">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQkAH6ggxAyTU635t8GQO9qM0Wjmd1VjA-XY9kGdu6Cg&s=10" alt="Olympic Games">
+<h3>Olympic Games</h3>
+<p>1 Gold Medal</p>
+<p>1992 Barcelona</p>
+</div>
+
+
+<div class="trophy">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdLayfTl_ihLE13FNXgeWnR-dhVXLIxDeunx_SBRl4jA&s=10" alt="Youth Titles">
+<h3>Youth Achievements</h3>
+<p>U-20 World Cup</p>
+<p>World Champions 1999</p>
+</div>
+</div>
+
+</section>
+
+
+</body>
+</html>

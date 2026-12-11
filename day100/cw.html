@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="form">
+
+    <input type="text" id="first-name" placeholder="first Name">
+    <input type="text" id="last-name" placeholder="last Name">
+    <input type="email" id="email" placeholder="Email">
+    <input type="tel" id="tel-number" placeholder="tel Number">
+    <input type="password" id="password" placeholder="Password">
+
+    <button type="submit">Submit</button>
+
+    </form>
+
+<script>
+    const form = document.getElementById("form");
+
+    form.addEventListener("submit", function(e) {
+    e.preventDefault();
+    alert("submited!")
+
+    const fn = document.getElementById("first-name").value;
+    const ln = document.getElementById("last-name").value;
+    const email = document.getElementById("email").value;
+    const telNum = document.getElementById("tel-number").value;
+    const password = document.getElementById("password").value;
+
+    console.log(fn);
+    console.log(ln);
+    console.log(email);
+    console.log(telNum);
+    console.log(password);
+    });
+</script>
+</body>
+</html>

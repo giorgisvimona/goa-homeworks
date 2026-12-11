@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="div">
+        <img id="photo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdLayfTl_ihLE13FNXgeWnR-dhVXLIxDeunx_SBRl4jA&s=10" alt="image">
+    </div>
+    <script>
+        const photos = [
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQkAH6ggxAyTU635t8GQO9qM0Wjmd1VjA-XY9kGdu6Cg&s=10",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp2IUWIr5iH1DHXnjkVpjs7DIuEb3iCQRl1u3U_eGTuQ&s=10",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP-EVec1Nlw_AehnV2v9D_MHBLGfUcXWKeay_6OAgGiA&s=10",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREXsktNW-7HpnZJRJ13X8tEqTtroJqc5OSjCDg3rJGEQ&s=10",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN0NvMbrZNqkDambRMW3X8EZ3jQfW0snjm4RcQBUtsvw&s"
+        ];
+        const myImg = document.getElementById("photo");
+        let index = 0;
+        myImg.src = photos[index];
+        document.addEventListener("keydown", (e) => {
+            if (e.key == "ArrowRight") {
+                if (index == 3) {
+                    index = 0;
+                    myImg.src = photos[index];
+                } else {
+                    index++;
+                    myImg.src = photos[index];
+                }
+            }
+
+            if (e.key == "ArrowLeft") {
+                if (index == 0) {
+                    index = 3;
+                    myImg.src = photos[index];
+                } else {
+                    index--;
+                    myImg.src = photos[index];
+                }
+            }
+        });
+    </script>
+</body>
+</html>
+
+

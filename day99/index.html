@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box{
+            background-color: green;
+            width: 50px;
+        }
+    </style>
+</head>
+<body>
+     <div id="box">i love pegones</div>
+    <button id="plius">+</button>
+
+    <script>
+        let box = document.getElementById("box");
+        let plus = document.getElementById("plius");
+        let x = 50;
+
+        plus.addEventListener("click", function() {
+            x += 10;
+            box.style.width = x + "px";
+            box.style.height = x + "px";
+        });
+    </script>
+</body>
+</html>

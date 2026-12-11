@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">  
+  <title>Frontend Mentor | Interactive rating component</title>
+  <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+    *{
+      margin: 0px;
+      padding: 0px;
+      box-sizing: border-box;
+    }
+    body{
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: hsl(216, 12%, 8%);
+      padding: 20px;
+    }
+    .cont{
+      max-width: 400px;
+      background-color: hsl(217, 16%, 41%);
+      padding: 32px;
+      border-radius: 25px;
+    }
+    .star{
+      height: 30px;
+      width: 30px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 50%;
+      margin-bottom: 30px;
+      background-color: hsl(213, 19%, 18%);
+    }
+    .star2{
+      width: 23px;
+      height: 20px;
+    }
+    h1{
+      color: white;
+      margin-bottom: 15px;
+    }
+    p{
+      color: hsl(213, 19%, 18%);
+      font-size: 15px;
+      line-height: 1.6;
+      margin-bottom: 25px;
+    }
+    .ratings{
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 30px;
+    }
+    .btn:hover{
+      background-color:hsl(25, 97%, 53%);
+      transition: all 0.3s;
+
+    }
+    .btn:active{
+      background-color: white;
+    }
+    .btn{
+      width: 50px;
+      height: 50px;
+      border: none;
+      border-radius: 50%;
+      background-color: hsl(213, 19%, 18%);
+      color: hsl(217, 12%, 63%);
+      cursor: pointer;
+    }
+    .submit{
+      width: 100%;
+      padding: 15px;
+      border: none;
+      border-radius: 30px;
+      background-color:hsl(25, 97%, 53%);
+      color: hsl(216, 12%, 8%);
+      
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="cont">
+    <div class="rate">
+      <div class="star"><img class="star2" src="images/icon-star.svg" alt="mze"></div>
+      <h1>How did we do?</h1>
+      <p>  Please let us know how we did with your support request. All feedback is appreciated to help us improve our offering!</p>
+      <div class="ratings">
+        <button class="btn">1</button>
+        <button class="btn">2</button>
+        <button class="btn">3</button>
+        <button class="btn">4</button>
+        <button class="btn">5</button>
+      </div>
+    <a href="thankyou.html"><button class="submit">SUBMIT</button></a>
+    </div>
+  </div>
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </footer>
+  <script>
+
+  </script>
+</body>
+</html>

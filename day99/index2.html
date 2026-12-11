@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box{
+            background-color: black;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <button id="red">red</button>
+    <button id="yellow">yellow</button>
+    <button id="green">green</button>
+
+    <div id="box">cucamber</div>
+
+    <script>
+        let box = document.getElementById("box");
+
+        document.getElementById("red").addEventListener("click", function() {
+            box.style.backgroundColor = "red";
+        });
+        document.getElementById("yellow").addEventListener("click", function() {
+            box.style.backgroundColor = "yellow";
+        });
+        document.getElementById("green").addEventListener("click", function() {
+            box.style.backgroundColor = "green";
+        });
+    </script>
+</body>
+</html>
